@@ -1,12 +1,15 @@
 # ICT Lab GitHub Desktop – Student List
 
+NamName:Awais malik
+Roll No: 6474634874
 
- Name: Riyan Maryam
-Roll No: 01-135252-066
-Name: Eesa Khan
-Roll No: 01-135252-020
+Name:Essa khan
+Roll No: 26140476
+
+
+
+ Name:Noor e Minahil
+Roll No: 261401035
 
 -- Add your details below this line (dont remove, only add/append) --
 
-Name: Muhammad Awais Malik
-Roll No: 01-135252-047
